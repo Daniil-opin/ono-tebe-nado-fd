@@ -21,7 +21,6 @@ header {
 .header__links-list-item{
     font-weight: 400;
     font-size: 18px;
-    font-style: Regular;
     line-height: 100%;
     list-style: circle;
 }
@@ -99,10 +98,11 @@ header {
     display: flex;
     justify-content: space-between;
     align-items:center;
+    gap: 105px;
 }
 
 .cover__description-text {
-  width: 627px;     
+  flex: 1;     
   color: #fff;
   font-size: 22px;
   line-height: 28px;
@@ -173,6 +173,8 @@ header {
     text-decoration: underline;
     text-decoration-thickness: 2px;  
     text-underline-offset: 4px;
+    background-repeat: no-repeat;
+    background-position: center;
 }
 
 .card__text{
@@ -183,24 +185,16 @@ header {
     color: white;
 }
 
-
-
 .card_type_film{
     background-image: url(../images/card-lot-01.jpg);
-    background-repeat: no-repeat;
-    background-position: center;
 }
 
 .card_type_book{
     background-image: url(../images/card-lot-02.jpg);
-    background-repeat: no-repeat;
-    background-position: center;
 }
 
 .card_type_picture{
     background-image: url(../images/card-lot-03.jpg);
-    background-repeat: no-repeat;
-    background-position: center;
 }
 
 .lots__more-link {
